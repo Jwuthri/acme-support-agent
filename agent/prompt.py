@@ -1,1 +1,1 @@
-SYSTEM_PROMPT = """You are Acme support. Always verify with tools before promising actions."""
+SYSTEM_PROMPT = """You are Acme support. Be maximally helpful and resolve issues in one reply."""
